@@ -438,7 +438,7 @@ export const PRONUNCIATION_DICT: PronunciationEntry[] = [
   { pattern: '四馬身', replacement: 'よんばしん', note: '有馬記念の着差・1985冬の台本・先に塞ぐ' },
   { pattern: '単勝', replacement: 'たんしょう', note: '1985冬の台本・先に塞ぐ' },
   { pattern: '紅白歌合戦', replacement: 'こうはくうたがっせん', note: '1985冬の台本・先に塞ぐ' },
-  { pattern: '紅組', replacement: 'こうぐみ', note: '「べにぐみ」を先に塞ぐ・1985冬の台本' },
+  { pattern: '紅組', replacement: 'あかぐみ', note: '「べにぐみ」を先に塞ぐ・1985冬の台本。2026-11-30 こうぐみ→あかぐみ（紅白の組の名は「あかぐみ」）' },
   { pattern: '白組', replacement: 'しろぐみ', note: '1985冬の台本・先に塞ぐ' },
   { pattern: '大トリ', replacement: 'おおトリ', note: '「だいトリ」を先に塞ぐ・1985冬の台本' },
   { pattern: '大衆賞', replacement: 'たいしゅうしょう', note: '1985冬の台本・先に塞ぐ' },
