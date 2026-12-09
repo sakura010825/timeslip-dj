@@ -58,6 +58,38 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-11-24T00:53:23.580Z"
+    },
+    {
+      "segmentIndex": 18,
+      "segmentName": "new-jinjinjinglebell",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T01:13:03.430Z"
+    },
+    {
+      "segmentIndex": 19,
+      "segmentName": "new-dontbeshy",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T01:16:48.317Z"
+    },
+    {
+      "segmentIndex": 20,
+      "segmentName": "new-happeninghere",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T01:07:12.157Z"
+    },
+    {
+      "segmentIndex": 21,
+      "segmentName": "new-kazeninatte",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T01:09:34.014Z"
     }
   ]
 }

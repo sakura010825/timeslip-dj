@@ -26,6 +26,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-10-26T08:17:44.053Z"
+    },
+    {
+      "segmentIndex": 13,
+      "segmentName": "new-yukinochristmas",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T00:58:43.621Z"
     }
   ]
 }

@@ -34,6 +34,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-11-24T01:00:33.049Z"
+    },
+    {
+      "segmentIndex": 14,
+      "segmentName": "new-kohaku1994",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-09T01:18:35.324Z"
     }
   ]
 }
