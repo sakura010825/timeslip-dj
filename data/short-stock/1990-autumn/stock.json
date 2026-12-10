@@ -34,6 +34,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-09T00:58:43.621Z"
+    },
+    {
+      "segmentIndex": 14,
+      "segmentName": "new-virginsnow",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:50:14.557Z"
     }
   ]
 }

@@ -34,6 +34,30 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-09T01:10:42.147Z"
+    },
+    {
+      "segmentIndex": 14,
+      "segmentName": "new-resistance",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T01:09:33.649Z"
+    },
+    {
+      "segmentIndex": 15,
+      "segmentName": "new-believeagain",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:48:00.042Z"
+    },
+    {
+      "segmentIndex": 16,
+      "segmentName": "new-yoruhit1000",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T01:02:44.764Z"
     }
   ]
 }

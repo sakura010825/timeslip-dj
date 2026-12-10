@@ -42,6 +42,22 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-11-24T01:02:22.635Z"
+    },
+    {
+      "segmentIndex": 15,
+      "segmentName": "new-koiwoshichaimashita",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:50:45.341Z"
+    },
+    {
+      "segmentIndex": 16,
+      "segmentName": "new-jankenpyon",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:57:19.769Z"
     }
   ]
 }

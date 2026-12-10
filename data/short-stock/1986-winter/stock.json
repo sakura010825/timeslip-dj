@@ -50,6 +50,46 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-09T01:19:12.166Z"
+    },
+    {
+      "segmentIndex": 16,
+      "segmentName": "new-whiterabbit",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:59:10.373Z"
+    },
+    {
+      "segmentIndex": 17,
+      "segmentName": "new-hakone1987",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T01:03:54.522Z"
+    },
+    {
+      "segmentIndex": 18,
+      "segmentName": "new-oshare3030",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:53:10.876Z"
+    },
+    {
+      "segmentIndex": 19,
+      "segmentName": "new-dokuganryu",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T01:02:11.176Z"
+    },
+    {
+      "segmentIndex": 20,
+      "segmentName": "new-onewaygeneration",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T00:48:34.274Z"
     }
   ]
 }

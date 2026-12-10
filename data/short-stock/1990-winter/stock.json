@@ -50,6 +50,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-09T01:01:11.642Z"
+    },
+    {
+      "segmentIndex": 16,
+      "segmentName": "new-taiyotohokori",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-10T01:10:07.158Z"
     }
   ]
 }
