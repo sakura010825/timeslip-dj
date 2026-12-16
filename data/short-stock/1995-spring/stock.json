@@ -18,6 +18,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-10-26T08:14:26.108Z"
+    },
+    {
+      "segmentIndex": 12,
+      "segmentName": "new-maicca",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:12:44.959Z"
     }
   ]
 }

@@ -90,6 +90,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-10T00:48:34.274Z"
+    },
+    {
+      "segmentIndex": 21,
+      "segmentName": "new-tooadult",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:08:25.872Z"
     }
   ]
 }

@@ -10,6 +10,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-11-16T00:21:30.942Z"
+    },
+    {
+      "segmentIndex": 11,
+      "segmentName": "new-kanashimini2",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:33:45.612Z"
     }
   ]
 }

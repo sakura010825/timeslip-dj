@@ -58,6 +58,54 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-10T01:02:44.764Z"
+    },
+    {
+      "segmentIndex": 17,
+      "segmentName": "new-youweremine",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:05:03.681Z"
+    },
+    {
+      "segmentIndex": 18,
+      "segmentName": "new-lonelyway",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:05:37.689Z"
+    },
+    {
+      "segmentIndex": 19,
+      "segmentName": "new-kanpai",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:06:45.595Z"
+    },
+    {
+      "segmentIndex": 20,
+      "segmentName": "new-shininstar",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:06:13.369Z"
+    },
+    {
+      "segmentIndex": 21,
+      "segmentName": "new-almauj",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:33:45.116Z"
+    },
+    {
+      "segmentIndex": 22,
+      "segmentName": "new-lastemperor",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:07:54.119Z"
     }
   ]
 }

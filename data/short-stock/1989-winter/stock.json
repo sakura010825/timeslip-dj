@@ -74,6 +74,14 @@
       "ttsModel": "gpt-4o-mini-tts-2025-12-15",
       "ttsVoice": "onyx",
       "generatedAt": "2026-12-10T01:01:28.871Z"
+    },
+    {
+      "segmentIndex": 19,
+      "segmentName": "new-yumewoshinjite",
+      "segmentLabel": "新作",
+      "ttsModel": "gpt-4o-mini-tts-2025-12-15",
+      "ttsVoice": "onyx",
+      "generatedAt": "2026-12-16T02:11:35.052Z"
     }
   ]
 }
